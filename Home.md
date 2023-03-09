@@ -6,3 +6,7 @@ More History Versions:
 Apple Silicon:
 
 - https://github.com/lisanet/Argyll-macos-arm
+
+Fake Sensor:
+
+- https://github.com/scyomantion/FakeSensor
