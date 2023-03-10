@@ -1,4 +1,9 @@
-More History Versions:
+Control place:
+
+- https://github.com/eoyilmaz/displaycal-py3
+- https://github.com/CursedHardware/little-argyll-unofficial-mirror
+
+More History versions:
 
 - https://github.com/beku/Argyll-Releases
 - https://github.com/sirenoremac/argyllFork
