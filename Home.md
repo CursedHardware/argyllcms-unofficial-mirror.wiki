@@ -11,6 +11,7 @@ More History versions:
 Apple Silicon:
 
 - https://github.com/lisanet/Argyll-macos-arm
+- https://github.com/Homebrew/homebrew-core/blob/HEAD/Formula/argyll-cms.rb
 
 Fake Sensor:
 
